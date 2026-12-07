@@ -44,7 +44,7 @@
     "@opentag/store": "workspace:*",
     "better-sqlite3": "^11.7.0",
     "drizzle-orm": "^0.45.2",
-    "hono": "^4.6.15",
+    "hono": "^4.13.16",
     "zod": "^3.24.1"
   },
   "devDependencies": {

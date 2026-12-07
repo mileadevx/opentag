@@ -28,7 +28,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/dispatcher':
         specifier: workspace:*
         version: link:../../packages/dispatcher
@@ -140,7 +140,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../../packages/client
@@ -151,8 +151,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/slack
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       tsup:
         specifier: ^8.5.1
@@ -168,7 +168,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../../packages/client
@@ -179,8 +179,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/telegram
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       tsup:
         specifier: ^8.5.1
@@ -212,7 +212,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../../packages/client
@@ -223,8 +223,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/dispatcher
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       tsx:
         specifier: ^4.19.2
@@ -341,8 +341,8 @@ importers:
         specifier: ^0.45.2
         version: 0.45.2(@types/better-sqlite3@7.6.13)(better-sqlite3@11.10.0)
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
       zod:
         specifier: ^3.24.1
         version: 3.25.76
@@ -361,7 +361,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../client
@@ -369,8 +369,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       tsup:
         specifier: ^8.3.5
@@ -383,7 +383,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../client
@@ -391,8 +391,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       tsup:
         specifier: ^8.3.5
@@ -424,7 +424,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../client
@@ -471,7 +471,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.13.7
-        version: 1.19.14(hono@4.12.27)
+        version: 1.19.14(hono@4.13.16)
       '@opentag/client':
         specifier: workspace:*
         version: link:../client
@@ -479,8 +479,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       hono:
-        specifier: ^4.6.15
-        version: 4.12.27
+        specifier: ^4.13.16
+        version: 4.13.16
       ws:
         specifier: ^8.21.0
         version: 8.21.0
@@ -1707,8 +1707,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@4.12.27:
-    resolution: {integrity: sha512-1yrb/+w6HWQJrUCLkJ2IF5jNIPvvFkblV5RNOYl6bV+OA6p9GLcMpHFFGTosSvHvcAUibuUukRqhlYI4z32C7Q==}
+  hono@4.13.16:
+    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
     engines: {node: '>=16.9.0'}
 
   ieee754@1.2.1:
@@ -2494,9 +2494,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@hono/node-server@1.19.14(hono@4.12.27)':
+  '@hono/node-server@1.19.14(hono@4.13.16)':
     dependencies:
-      hono: 4.12.27
+      hono: 4.13.16
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3139,7 +3139,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@4.12.27: {}
+  hono@4.13.16: {}
 
   ieee754@1.2.1: {}
 

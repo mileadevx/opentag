@@ -14,7 +14,7 @@
     "@opentag/client": "workspace:*",
     "@opentag/core": "workspace:*",
     "@opentag/telegram": "workspace:*",
-    "hono": "^4.6.15"
+    "hono": "^4.13.16"
   },
   "devDependencies": {
     "tsx": "^4.19.2",
